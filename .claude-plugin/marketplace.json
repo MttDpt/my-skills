@@ -1,0 +1,79 @@
+{
+  "name": "mttdpt-skills",
+  "description": "Matteo's external skills, grouped by personal_brain topic",
+  "owner": {
+    "name": "Matteo"
+  },
+  "plugins": [
+    {
+      "name": "design-vocabulary",
+      "source": "./plugins/design-vocabulary",
+      "description": "UX/UI / Design vocabulary: animation-vocabulary, vocabulary, reframe"
+    },
+    {
+      "name": "brand-and-visual-design",
+      "source": "./plugins/brand-and-visual-design",
+      "description": "UX/UI / Brand and visual design: baseline-ui, design-taste-frontend, emil-design-eng, extract-taste"
+    },
+    {
+      "name": "design-systems",
+      "source": "./plugins/design-systems",
+      "description": "UX/UI / Design systems: create-design-md, ds-adoption-plan, ds-ai-rails, ds-ascii, ds-inspection, ds-token-architecture, learn-taste, accessibility-per-component, agent-instructions, cicd-integration, codebase-index, component-api-validator, component-audit, component-decision-tree, design-to-code-check, docs-coverage, drift-detection, metadata-schema-generator, naming-audit, pattern-documentation, schema-validator, system-health, theme-audit, token-audit, token-compliance, token-documentation, usage-guidelines, figma-variable-audit, version-bump-advisor, ai-component-description, change-communication, full-diagnostic, release-check"
+    },
+    {
+      "name": "motion-and-gestures",
+      "source": "./plugins/motion-and-gestures",
+      "description": "UX/UI / Motion and gestures: animate, animate-expo, apple-design, choreograph, gestures, transitions-dev, transitions-ui-generation"
+    },
+    {
+      "name": "motion-review-and-performance",
+      "source": "./plugins/motion-review-and-performance",
+      "description": "UX/UI / Motion review and performance: animation-performance, find-animation-opportunities, fixing-motion-performance, improve-animations, remove-animations, review-animations, transitions-polish"
+    },
+    {
+      "name": "prototyping-and-ui-checks",
+      "source": "./plugins/prototyping-and-ui-checks",
+      "description": "UX/UI / Prototyping and UI checks: break-ui, component-canvas, create-canvas, mobile-native, pick-ui-library, prototype, ui-skills-root"
+    },
+    {
+      "name": "editing-and-plain-language",
+      "source": "./plugins/editing-and-plain-language",
+      "description": "Writing and communication / Editing and plain language: bro, humanizer, unslop"
+    },
+    {
+      "name": "progress-summaries",
+      "source": "./plugins/progress-summaries",
+      "description": "Writing and communication / Progress summaries: ketchup, ketchup-video"
+    },
+    {
+      "name": "questioning-and-refining-requests",
+      "source": "./plugins/questioning-and-refining-requests",
+      "description": "Working with AI / Questioning and refining requests: grill-me, grilling, in-your-own-words, sharpen"
+    },
+    {
+      "name": "explanations-and-walkthroughs",
+      "source": "./plugins/explanations-and-walkthroughs",
+      "description": "Working with AI / Explanations and walkthroughs: how, teach, why"
+    },
+    {
+      "name": "finding-the-right-skill",
+      "source": "./plugins/finding-the-right-skill",
+      "description": "Working with AI / Finding the right skill: ask-emil, find-skills"
+    },
+    {
+      "name": "vaults-and-note-formats",
+      "source": "./plugins/vaults-and-note-formats",
+      "description": "Obsidian / Vaults and note formats: obsidian-bases, obsidian-cli, obsidian-markdown, json-canvas"
+    },
+    {
+      "name": "clippings-and-templates",
+      "source": "./plugins/clippings-and-templates",
+      "description": "Obsidian / Clippings and templates: defuddle, knap"
+    },
+    {
+      "name": "architecture-and-swift",
+      "source": "./plugins/architecture-and-swift",
+      "description": "Software development / Architecture and Swift: architect, write-swift"
+    }
+  ]
+}

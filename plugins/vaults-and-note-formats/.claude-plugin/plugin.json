@@ -1,0 +1,11 @@
+{
+  "name": "vaults-and-note-formats",
+  "description": "Obsidian / Vaults and note formats: obsidian-bases, obsidian-cli, obsidian-markdown, json-canvas",
+  "author": {
+    "name": "Matteo"
+  },
+  "keywords": [
+    "obsidian",
+    "vaults-and-note-formats"
+  ]
+}

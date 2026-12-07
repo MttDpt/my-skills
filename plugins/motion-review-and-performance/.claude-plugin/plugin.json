@@ -1,0 +1,11 @@
+{
+  "name": "motion-review-and-performance",
+  "description": "UX/UI / Motion review and performance: animation-performance, find-animation-opportunities, fixing-motion-performance, improve-animations, remove-animations, review-animations, transitions-polish",
+  "author": {
+    "name": "Matteo"
+  },
+  "keywords": [
+    "ux-ui",
+    "motion-review-and-performance"
+  ]
+}

@@ -4,6 +4,10 @@ description: "Teach the expert words for what the operator is building, borrow w
 disable-model-invocation: true
 ---
 
+## Chat-only scope
+
+Give the requested wording or explanation in this chat. Use only read-only inspection for any context or sources you need. Do not edit files, create artifacts, run project commands, change local or remote state, or delegate work. Return any rewritten request as text for the user. Do not submit it or act on it. Implementation requires a separate request outside this skill.
+
 Teach the operator the expert words for what they are building. Start from their own files, code and description, not a summary.
 
 If their description could name more than one problem, first list the two or three problems it could be, each with the one term that names it and the sign that would tell it apart from the others. Then teach the words for the most likely one and say why you picked it.

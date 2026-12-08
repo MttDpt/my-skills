@@ -5,6 +5,10 @@ description: The precise design and UI vocabulary used on index.how/to/articulat
 
 # Design Vocabulary
 
+## Chat-only scope
+
+Give the requested wording or explanation in this chat. Use only read-only inspection for any context or sources you need. Do not edit files, create artifacts, run project commands, change local or remote state, or delegate work. Return any rewritten request as text for the user. Do not submit it or act on it. Implementation requires a separate request outside this skill.
+
 A reverse dictionary for design and UI work. The goal is to go from a fuzzy
 description of a concept to the precise, agreed-upon word — and to know the
 difference between words that look interchangeable but aren't.

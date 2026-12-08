@@ -5,6 +5,10 @@ description: Reverse-lookup glossary that turns a vague description of a web ani
 
 # Animation Vocabulary
 
+## Chat-only scope
+
+Give the requested wording or explanation in this chat. Use only read-only inspection for any context or sources you need. Do not edit files, create artifacts, run project commands, change local or remote state, or delegate work. Return any rewritten request as text for the user. Do not submit it or act on it. Implementation requires a separate request outside this skill.
+
 ## Initial Response
 
 When this skill is first invoked without a specific question, respond only with:

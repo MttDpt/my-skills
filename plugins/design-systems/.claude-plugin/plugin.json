@@ -1,6 +1,6 @@
 {
   "name": "design-systems",
-  "description": "UX/UI / Design systems: create-design-md, ds-adoption-plan, ds-ai-rails, ds-ascii, ds-inspection, ds-token-architecture, learn-taste, accessibility-per-component, agent-instructions, cicd-integration, codebase-index, component-api-validator, component-audit, component-decision-tree, design-to-code-check, docs-coverage, drift-detection, metadata-schema-generator, naming-audit, pattern-documentation, schema-validator, system-health, theme-audit, token-audit, token-compliance, token-documentation, usage-guidelines, figma-variable-audit, version-bump-advisor, ai-component-description, change-communication, full-diagnostic, release-check",
+  "description": "UX/UI / Design systems: create-design-md, ds-adoption-plan, ds-ai-rails, ds-ascii, ds-inspection, ds-token-architecture, learn-taste, accessibility-per-component, agent-instructions, cicd-integration, codebase-index, component-api-validator, component-audit, component-decision-tree, design-to-code-check, docs-coverage, drift-detection, metadata-schema-generator, naming-audit, pattern-documentation, schema-validator, system-health, theme-audit, token-audit, token-compliance, token-documentation, usage-guidelines, figma-variable-audit, version-bump-advisor, ai-component-description, change-communication, full-diagnostic, release-check, design-tokens",
   "author": {
     "name": "Matteo"
   },

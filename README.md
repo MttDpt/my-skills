@@ -78,6 +78,8 @@ Local and third-party skills mirrored for personal use. Authorship and licences 
 - pick-ui-library (Emil Kowalski (repository owner; individual authorship unverified))
 - prototype (Emil Kowalski (repository owner; individual authorship unverified))
 - ui-skills-root (ibelick (GitHub owner; creator unverified))
+- fix-layout-shift (Emil Kowalski (repository owner; individual authorship unverified))
+- ui-research (Emil Kowalski (repository owner; individual authorship unverified))
 
 ## `editing-and-plain-language` (Writing and communication / Editing and plain language)
 - bro (cursor (repository owner; creator unverified))
@@ -142,9 +144,10 @@ Local and third-party skills mirrored for personal use. Authorship and licences 
 - read-prj (Not verified)
 - set-up-starter-canvas (Not verified)
 - spec-design-feature (Not verified)
-- tldraw (Matteo (personal skill))
+- tldraw (Not verified)
 - viewport-audit (Not verified)
 - hallmark (Nutlope / Hassan El Mghari (upstream repository))
+- tldraw-offline (Not verified)
 
 ## Not included
 - component-docs: not installed

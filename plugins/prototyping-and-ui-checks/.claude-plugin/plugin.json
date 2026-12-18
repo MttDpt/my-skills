@@ -1,6 +1,6 @@
 {
   "name": "prototyping-and-ui-checks",
-  "description": "UX/UI / Prototyping and UI checks: break-ui, component-canvas, create-canvas, mobile-native, pick-ui-library, prototype, ui-skills-root",
+  "description": "UX/UI / Prototyping and UI checks: break-ui, component-canvas, create-canvas, mobile-native, pick-ui-library, prototype, ui-skills-root, fix-layout-shift, ui-research",
   "author": {
     "name": "Matteo"
   },

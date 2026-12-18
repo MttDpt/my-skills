@@ -78,7 +78,7 @@
     {
       "name": "local-skills",
       "source": "./plugins/local-skills",
-      "description": "Other independently installed local skills: audit-design-system-violations, audit-tdd, canvas-code-quality, capture-hydrated-screen, design, design-review, design-this, design-tokens, designer-pr-polish, document-design-preferences, generate-design, generate-design-system, generate-product-flows, generate-prototype, harden, html-to-jsx, hydrate-components, import-designs, launch-software-factory, onboarding, prd-writer, project-explainer, set-up-starter-canvas, spec-design-feature, viewport-audit, hallmark"
+      "description": "Other independently installed local skills: audit-design-system-violations, audit-tdd, canvas-code-quality, capture-hydrated-screen, design, design-review, design-this, design-tokens, designer-pr-polish, document-design-preferences, generate-design, generate-design-system, generate-product-flows, generate-prototype, harden, html-to-jsx, hydrate-components, import-designs, launch-software-factory, onboarding, prd-writer, read-prj, set-up-starter-canvas, spec-design-feature, viewport-audit, hallmark"
     }
   ]
 }

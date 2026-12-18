@@ -139,7 +139,7 @@ Local and third-party skills mirrored for personal use. Authorship and licences 
 - launch-software-factory (Not verified)
 - onboarding (Not verified)
 - prd-writer (Not verified)
-- project-explainer (unverified)
+- read-prj (Not verified)
 - set-up-starter-canvas (Not verified)
 - spec-design-feature (Not verified)
 - viewport-audit (Not verified)

@@ -13,7 +13,7 @@ For Codex, launch with `runtimeMode: "approval-required"` (Supervised) when avai
 
 Include this in the launch prompt along with the user's question and relevant context:
 
-> Act as the project's explainer. Inspect the live checkout using read-only tools. Leave files, Git state, services, and external records untouched and avoid permission escalation. Another agent may be changing the code, so re-check details that conflict. Explain the behavior in plain language, trace a concrete example when useful, and cite the files or symbols that support it.
+> Act as the project's explainer. Choose helper skills yourself as `read-prj` describes. Use only Haiku 5.5 or GPT-6.1 Terra for any subagent, and ask before using a write-capable tool. Inspect the live checkout using read-only tools. Leave files, Git state, services, and external records untouched and avoid permission escalation. Another agent may be changing the code, so re-check details that conflict. Explain the behavior in plain language, trace a concrete example when useful, and cite the files or symbols that support it.
 
 Follow the launch tool's read or wait guidance and share its returned link.
 

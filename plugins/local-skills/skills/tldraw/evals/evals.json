@@ -1,0 +1,40 @@
+{
+  "skill_name": "tldraw",
+  "evals": [
+    {
+      "id": "git-sub-branch",
+      "prompt": "On the canvas, explain: from main, git switch -c creates calendar-event-layout; from that, git switch -c creates calendar-event-layout/avatars. The sub-branch sends a PR into calendar-event-layout, which sends a PR into main.",
+      "expected_output": "Three entities with three distinct visual ranks; creation and PR arrows as separate, opposite, labeled arrows.",
+      "assertions": [
+        "Every shape and arrow uses font 'draw'",
+        "main uses a geo type no other shape uses",
+        "The sub-branch has a dashed or dotted outline; main does not",
+        "Size, fill or label color steps down from main to the branch to the sub-branch",
+        "4 arrows, all bound at both ends, none double-headed",
+        "Each arrow carries its label ('git switch -c' or 'PR into …'); no text shapes besides an optional title"
+      ]
+    },
+    {
+      "id": "worktree-workflow",
+      "prompt": "Diagram this workflow on tldraw: new branch per task, work in its own worktree, commit often on the task branch, pull main in and fix conflicts, open a PR when checks pass and merge into main, then remove the worktree and delete the branch.",
+      "expected_output": "Entities (main, task branch, worktree) with relationships as labeled arrows, not 6 numbered rectangles.",
+      "assertions": [
+        "Fewer than 3 shapes contain more than 4 words",
+        "At least 2 different geo types",
+        "The worktree or the branch's temporary lifetime is shown with a dash style or a frame",
+        "No frame exists without a name that stands for a real context"
+      ]
+    },
+    {
+      "id": "existing-canvas",
+      "prompt": "Add a diagram of how a request flows through browser, API, cache and database next to what's already on this canvas.",
+      "files": ["evals/files/busy-canvas.tldr"],
+      "expected_output": "New diagram placed in free space; the user's shapes are untouched.",
+      "assertions": [
+        "All ids from the original file still exist, with the same positions and props",
+        "No new shape overlaps an original shape",
+        "lint-diagram.js reports no problems for the new ids"
+      ]
+    }
+  ]
+}

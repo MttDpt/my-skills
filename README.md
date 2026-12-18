@@ -142,6 +142,7 @@ Local and third-party skills mirrored for personal use. Authorship and licences 
 - read-prj (Not verified)
 - set-up-starter-canvas (Not verified)
 - spec-design-feature (Not verified)
+- tldraw (Matteo (personal skill))
 - viewport-audit (Not verified)
 - hallmark (Nutlope / Hassan El Mghari (upstream repository))
 

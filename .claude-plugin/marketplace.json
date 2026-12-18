@@ -18,7 +18,7 @@
     {
       "name": "design-systems",
       "source": "./plugins/design-systems",
-      "description": "UX/UI / Design systems: create-design-md, ds-adoption-plan, ds-ai-rails, ds-ascii, ds-inspection, ds-token-architecture, learn-taste, accessibility-per-component, agent-instructions, cicd-integration, codebase-index, component-api-validator, component-audit, component-decision-tree, design-to-code-check, docs-coverage, drift-detection, metadata-schema-generator, naming-audit, pattern-documentation, schema-validator, system-health, theme-audit, token-audit, token-compliance, token-documentation, usage-guidelines, figma-variable-audit, version-bump-advisor, ai-component-description, change-communication, full-diagnostic, release-check, design-tokens"
+      "description": "UX/UI / Design systems: ui-sdk, create-design-md, ds-adoption-plan, ds-ai-rails, ds-ascii, ds-inspection, ds-token-architecture, learn-taste, accessibility-per-component, agent-instructions, cicd-integration, codebase-index, component-api-validator, component-audit, component-decision-tree, design-to-code-check, docs-coverage, drift-detection, metadata-schema-generator, naming-audit, pattern-documentation, schema-validator, system-health, theme-audit, token-audit, token-compliance, token-documentation, usage-guidelines, figma-variable-audit, version-bump-advisor, ai-component-description, change-communication, full-diagnostic, release-check"
     },
     {
       "name": "motion-and-gestures",
@@ -33,7 +33,7 @@
     {
       "name": "prototyping-and-ui-checks",
       "source": "./plugins/prototyping-and-ui-checks",
-      "description": "UX/UI / Prototyping and UI checks: break-ui, component-canvas, create-canvas, mobile-native, pick-ui-library, prototype, ui-skills-root, viewport-audit"
+      "description": "UX/UI / Prototyping and UI checks: break-ui, component-canvas, create-canvas, mobile-native, pick-ui-library, prototype, ui-skills-root"
     },
     {
       "name": "editing-and-plain-language",
@@ -74,6 +74,11 @@
       "name": "architecture-and-swift",
       "source": "./plugins/architecture-and-swift",
       "description": "Software development / Architecture and Swift: architect, write-swift"
+    },
+    {
+      "name": "local-skills",
+      "source": "./plugins/local-skills",
+      "description": "Other independently installed local skills: audit-design-system-violations, audit-tdd, canvas-code-quality, capture-hydrated-screen, design, design-review, design-this, design-tokens, designer-pr-polish, document-design-preferences, generate-design, generate-design-system, generate-product-flows, generate-prototype, harden, html-to-jsx, hydrate-components, import-designs, launch-software-factory, onboarding, prd-writer, set-up-starter-canvas, spec-design-feature, viewport-audit, hallmark"
     }
   ]
 }
